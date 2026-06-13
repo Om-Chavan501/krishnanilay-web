@@ -24,7 +24,8 @@ html {
   scroll-behavior: smooth;
   /* proximity = magnetize to section starts only when close; free-scroll otherwise */
   scroll-snap-type: y proximity;
-  scroll-padding-top: 0;
+  /* offsets snap-stops AND anchor-link jumps below the fixed navbar */
+  scroll-padding-top: 80px;
 }
 
 /* every <section> becomes a snap point at its top edge */
@@ -33,10 +34,12 @@ section {
   scroll-snap-stop: normal;
 }
 
-/* hero is the one place where mandatory-feel makes sense */
+/* hero is the one place where mandatory-feel makes sense; no padding needed
+   because the navbar is transparent over the hero */
 section#top {
   scroll-snap-align: start;
   scroll-snap-stop: always;
+  scroll-margin-top: -80px;
 }
 
 body {
