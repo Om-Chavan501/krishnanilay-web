@@ -1,0 +1,22 @@
+{
+  "outdoor": [
+    { "title": "First Light",          "description": "Sunrise mist over the Konkan hills",     "image": "/images/views/views_sunrise_misty_valley.jpeg" },
+    { "title": "Terrace by Day",       "description": "The wood-deck terrace and valley view",  "image": "/images/hero/hero_terrace_balcony_valley.jpeg" },
+    { "title": "Evening Glow",         "description": "Sunset over the coastal hills",          "image": "/images/hero/hero_sunset_view.jpeg" },
+    { "title": "The Facade",           "description": "The villa exterior in golden hour",      "image": "/images/gallery/gallery_outdoor_facade_day.jpeg" },
+    { "title": "Side Passage",         "description": "Checkered tile walkway by the garden",   "image": "/images/gallery/gallery_outdoor_covered_walkway.jpeg" },
+    { "title": "Garden Corner",        "description": "Jasmine and bougainvillea by the wall",  "image": "/images/gallery/gallery_outdoor_courtyard_well.jpeg" },
+    { "title": "Hillside Vista",       "description": "Layered hills fading into haze",         "image": "/images/views/views_sunset_haze.jpeg" },
+    { "title": "Misty Morning",        "description": "Valley wrapped in low mist",             "image": "/images/views/views_misty_valley_morning.jpeg" }
+  ],
+  "indoor": [
+    { "title": "Living Hall",          "description": "Open-plan living with natural light",    "image": "/images/gallery/gallery_indoor_living_open_plan.jpeg" },
+    { "title": "Kitchen",              "description": "Bright modular kitchen",                 "image": "/images/gallery/gallery_indoor_kitchen_window.jpeg" },
+    { "title": "Bedroom",              "description": "Spacious AC bedroom",                    "image": "/images/gallery/gallery_indoor_bedroom_blue_accent.jpeg" },
+    { "title": "Bedroom View",         "description": "Bedroom opening to the terrace",         "image": "/images/gallery/gallery_indoor_bedroom_view.jpeg" },
+    { "title": "Bathroom",             "description": "Modern attached bathroom",               "image": "/images/gallery/gallery_indoor_bathroom_black_marble.jpeg" },
+    { "title": "Lounge",               "description": "Sit-down lounge space",                  "image": "/images/gallery/gallery_indoor_lounge_space.jpeg" },
+    { "title": "Staircase",            "description": "Staircase to the upper level",           "image": "/images/gallery/gallery_indoor_staircase.jpeg" },
+    { "title": "Open Hall",            "description": "Long open living area",                  "image": "/images/gallery/gallery_indoor_living_long_space.jpeg" }
+  ]
+}

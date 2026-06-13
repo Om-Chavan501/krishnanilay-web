@@ -1,0 +1,23 @@
+{
+  "quote": "Where the Konkan coast slows down and the hills exhale",
+  "paragraphs": [
+    "KrishnaNilay is a private villa tucked into the Sea Vista enclave at Malgund — a quiet coastal village a kilometer from the beach and minutes from the Swayambhu Ganpati temple at Ganpatipule.",
+    "Set on a gentle rise, the villa opens onto layered views of forested hills that drift into mist at dawn and glow at sunset. The Arabian Sea is a short walk away; the Konkan coast unfolds in every direction.",
+    "Inside, the rooms are bright and unfussy — meant for families, friends, and slow weekends. A long wood-deck terrace runs along the valley side, made for early chai, late conversations, and watching the sky change.",
+    "It is not a resort. It is a home — and for a few days, it can be yours."
+  ],
+  "usp_items": [
+    { "icon": "FaUmbrellaBeach", "title": "Walk to the Beach",       "description": "Malgund Beach ~1 km, Ganpatipule ~3 km" },
+    { "icon": "FaMountain",      "title": "Hill & Valley Views",     "description": "Layered Konkan hills from terrace and rooms" },
+    { "icon": "FaOm",            "title": "Swayambhu Ganpati Nearby","description": "One of Maharashtra's revered Ashtavinayak shrines" },
+    { "icon": "FaHome",          "title": "Whole-Villa Privacy",     "description": "The villa is yours — no shared spaces" },
+    { "icon": "FaUtensils",      "title": "Fully Equipped Kitchen",  "description": "Cook your own, or arrange a local cook" },
+    { "icon": "FaCar",           "title": "Private Parking",         "description": "Drive in, settle in, stay in" }
+  ],
+  "stats": [
+    { "label": "Sleeps",    "value": "TBD", "sub": "Guests"    },
+    { "label": "Bedrooms",  "value": "TBD", "sub": "Rooms"     },
+    { "label": "Bathrooms", "value": "TBD", "sub": "En-suite"  },
+    { "label": "Distance",  "value": "~1",  "sub": "km to beach" }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "address": "Sea Vista, Malgund, Ganpatipule, Ratnagiri 415615, Maharashtra, India",
+  "coordinates": { "lat": 17.169167, "lng": 73.2699809 },
+  "google_map": {
+    "url": "https://maps.app.goo.gl/P5HDfZV1oBbe8R4E7",
+    "embed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3777!2d73.2699809!3d17.169167!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bea1ab60d488e2b%3A0x566ce8a11c816371!2sSea%20Vista!5e0!3m2!1sen!2sin!4v1700000000000"
+  },
+  "distances": [
+    { "place": "Malgund Beach",            "distance": "1 km",   "time": "5 m",  "icon": "FaUmbrellaBeach" },
+    { "place": "Ganpatipule Beach",        "distance": "3 km",   "time": "10 m", "icon": "FaWater" },
+    { "place": "Swayambhu Ganpati Temple", "distance": "3 km",   "time": "10 m", "icon": "FaOm" },
+    { "place": "Prachin Konkan Museum",    "distance": "4 km",   "time": "12 m", "icon": "FaLandmark" },
+    { "place": "Jaigad Fort",              "distance": "25 km",  "time": "45 m", "icon": "GiCastle" },
+    { "place": "Ratnagiri City",           "distance": "35 km",  "time": "1 h",  "icon": "FaCity" },
+    { "place": "Ratnagiri Railway Station","distance": "45 km",  "time": "1h 15m","icon": "FaTrain" },
+    { "place": "Kolhapur Airport",         "distance": "175 km", "time": "4h",   "icon": "FaPlane" }
+  ],
+  "nearby_attractions": [
+    {
+      "category": "Beaches & Coast",
+      "items": [
+        { "name": "Malgund Beach",       "distance": "1 km",  "icon": "FaUmbrellaBeach", "description": "Quiet, less crowded — local snacks & coconut water" },
+        { "name": "Ganpatipule Beach",   "distance": "3 km",  "icon": "FaWater",         "description": "White sand, water sports, the famous coastal stretch" },
+        { "name": "Aare-Ware Beach",     "distance": "12 km", "icon": "FaWater",         "description": "Twin beaches with a winding coastal drive" }
+      ]
+    },
+    {
+      "category": "Temples & Heritage",
+      "items": [
+        { "name": "Swayambhu Ganpati Temple", "distance": "3 km",  "icon": "FaOm",         "description": "400-year-old self-manifested Ganpati shrine" },
+        { "name": "Kavi Keshavsut Smarak",    "distance": "1 km",  "icon": "FaBookOpen",   "description": "Memorial to the Marathi poet, born in Malgund" },
+        { "name": "Prachin Konkan Museum",    "distance": "4 km",  "icon": "FaLandmark",   "description": "Open-air museum of old Konkan life" }
+      ]
+    },
+    {
+      "category": "Forts & Viewpoints",
+      "items": [
+        { "name": "Jaigad Fort",       "distance": "25 km", "icon": "GiCastle",  "description": "Coastal sea fort overlooking the Shastri river mouth" },
+        { "name": "Ratnadurg Fort",    "distance": "35 km", "icon": "GiCastle",  "description": "Horseshoe-shaped sea fort at Ratnagiri" }
+      ]
+    },
+    {
+      "category": "Day Trips",
+      "items": [
+        { "name": "Velneshwar Beach",       "distance": "55 km", "icon": "FaWater",      "description": "Calm, secluded beach with palm groves" },
+        { "name": "Marleshwar Falls & Temple", "distance": "60 km", "icon": "FaWater",   "description": "Waterfall + cave temple inside a gorge" },
+        { "name": "Pawas (Swami Swarupanand Ashram)", "distance": "45 km", "icon": "FaOm", "description": "Peaceful spiritual retreat" }
+      ]
+    }
+  ],
+  "travel_options": [
+    { "type": "By Road",  "icon": "FaCar",   "time": "From Pune ~7h, Mumbai ~8h", "note": "Best via NH66",           "details": "Self-drive recommended; smooth tar roads via Chiplun" },
+    { "type": "By Train", "icon": "FaTrain", "time": "Konkan Railway",            "note": "Ratnagiri Station, 45 km", "details": "Trains from Mumbai, Pune, Goa; taxis available at station" },
+    { "type": "By Air",   "icon": "FaPlane", "time": "Kolhapur 4h drive",         "note": "Closest airport",         "details": "Or fly to Mumbai (~8h drive) / Pune (~7h drive)" }
+  ]
+}

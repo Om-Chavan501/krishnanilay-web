@@ -1,0 +1,24 @@
+{
+  "slides": [
+    {
+      "title": "Konkan, Quietly Yours",
+      "subtitle": "A coastal villa in Malgund where the hills meet the Arabian Sea",
+      "image": "/images/views/views_sunrise_misty_valley.jpeg"
+    },
+    {
+      "title": "Wake Up to Misty Horizons",
+      "subtitle": "Sunrise over forested valleys, every single morning",
+      "image": "/images/hero/hero_terrace_balcony_valley.jpeg"
+    },
+    {
+      "title": "Sundowns Over the Coast",
+      "subtitle": "Skies that turn gold as the day folds away",
+      "image": "/images/hero/hero_sunset_view.jpeg"
+    },
+    {
+      "title": "Space to Unwind",
+      "subtitle": "A wood-deck terrace built for slow evenings",
+      "image": "/images/hero/hero_terrace_wood_deck.jpeg"
+    }
+  ]
+}

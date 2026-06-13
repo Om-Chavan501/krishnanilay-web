@@ -1,0 +1,49 @@
+{
+  "amenities": [
+    {
+      "id": 1,
+      "title": "Valley-View Terrace",
+      "description": "A wood-deck terrace running along the hillside — sunrise chai, sundowner spot, stargazing seat.",
+      "icon": "FaUmbrellaBeach",
+      "image": "/images/amenities/amenities_terrace_valley_view.jpeg",
+      "highlights": ["Wide wood deck", "Panoramic view", "Sunrise + sunset", "Outdoor seating"],
+      "included": true
+    },
+    {
+      "id": 2,
+      "title": "Full Modular Kitchen",
+      "description": "Gas stove, fridge, utensils, and prep space — cook a full Konkan thali or just morning chai.",
+      "icon": "FaUtensils",
+      "image": "/images/gallery/gallery_indoor_kitchen_window.jpeg",
+      "highlights": ["Gas + utensils", "Fridge", "Crockery", "Local cook on request"],
+      "included": true
+    },
+    {
+      "id": 3,
+      "title": "Spacious Living Room",
+      "description": "An open hall that doubles as a games room, movie corner, or family gathering space.",
+      "icon": "FaCouch",
+      "image": "/images/gallery/gallery_indoor_living_open_plan.jpeg",
+      "highlights": ["Open layout", "Seating for groups", "Natural light", "TV"],
+      "included": true
+    },
+    {
+      "id": 4,
+      "title": "AC Bedrooms",
+      "description": "Air-conditioned rooms with attached bathrooms, designed for restful sleep after long beach days.",
+      "icon": "FaBed",
+      "image": "/images/gallery/gallery_indoor_bedroom_blue_accent.jpeg",
+      "highlights": ["AC", "Attached bath", "Storage", "Quiet"],
+      "included": true
+    },
+    {
+      "id": 5,
+      "title": "Private Parking",
+      "description": "Covered parking inside the property — no street parking, no fuss.",
+      "icon": "FaCar",
+      "image": "/images/gallery/gallery_outdoor_carport_entry.jpeg",
+      "highlights": ["Covered", "Multiple vehicles", "Inside gate", "24/7 access"],
+      "included": true
+    }
+  ]
+}
