@@ -12,14 +12,13 @@ await page.waitForTimeout(800)
 // Full page
 await page.screenshot({ path: `${OUT}/desktop-full.png`, fullPage: true })
 
-// Section-by-section viewport shots
+// Section-by-section viewport shots — smooth-scroll so Reveal triggers
 const sections = ['top', 'intro', 'amenities', 'gallery', 'location', 'contact']
 for (const id of sections) {
   await page.evaluate((s) => {
-    const el = document.querySelector(`#${s}`)
-    if (el) el.scrollIntoView({ behavior: 'instant', block: 'start' })
+    document.querySelector(`#${s}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
   }, id)
-  await page.waitForTimeout(400)
+  await page.waitForTimeout(1600)
   await page.screenshot({ path: `${OUT}/desktop-${id}.png` })
 }
 

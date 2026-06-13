@@ -2,13 +2,18 @@
 
 @theme {
   /* Ocean Beach Palette */
-  --color-ocean:  #2D4874;
-  --color-teal:   #406E81;
-  --color-sage:   #8F9F83;
-  --color-sand:   #E1DBDC;
-  --color-rose:   #DAB9B1;
-  --color-dark:   #1A2A3A;
-  --color-white:  #FAFAF8;
+  --color-ocean:    #2D4874;
+  --color-ocean-50: #F2F4F8;
+  --color-ocean-deep: #1B2D4F;
+  --color-teal:     #406E81;
+  --color-teal-50:  #EEF3F5;
+  --color-sage:     #8F9F83;
+  --color-sand:     #E1DBDC;
+  --color-sand-deep:#C7BCBE;
+  --color-rose:     #DAB9B1;
+  --color-rose-deep:#B58A80;
+  --color-dark:     #1A2A3A;
+  --color-white:    #FAFAF8;
 
   /* Fonts */
   --font-heading: "DM Serif Display", Georgia, serif;
@@ -17,6 +22,21 @@
 
 html {
   scroll-behavior: smooth;
+  /* proximity = magnetize to section starts only when close; free-scroll otherwise */
+  scroll-snap-type: y proximity;
+  scroll-padding-top: 0;
+}
+
+/* every <section> becomes a snap point at its top edge */
+section {
+  scroll-snap-align: start;
+  scroll-snap-stop: normal;
+}
+
+/* hero is the one place where mandatory-feel makes sense */
+section#top {
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
 }
 
 body {
@@ -32,4 +52,45 @@ h1, h2, h3, h4 {
   font-family: var(--font-heading);
   font-weight: 400;
   letter-spacing: -0.01em;
+}
+
+/* Subtle overlay scrollbar — no layout column */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--color-teal), var(--color-ocean));
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--color-ocean), var(--color-ocean-deep));
+}
+
+::selection {
+  background: var(--color-ocean);
+  color: var(--color-white);
+}
+
+/* Reusable keyframes */
+@keyframes kn-rise {
+  0%   { opacity: 0; transform: translateY(14px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes kn-scroll {
+  0%   { transform: translateY(-100%); }
+  60%  { transform: translateY(100%); }
+  100% { transform: translateY(100%); }
+}
+@keyframes kn-float {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-6px); }
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  html { scroll-behavior: auto; }
 }

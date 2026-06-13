@@ -110,6 +110,32 @@ See: [PENDING.md](PENDING.md)
 
 ---
 
+## D-011 · Single-page (anchor-nav), not multi-route · Active · 2026-06-14
+**Context:** User asked whether to split into separate routes (`/amenities`, `/gallery`, `/contact`) like BHV appears to.
+
+**Decision:** Stay single-page with anchor-nav. Sections are visually distinct but live on one document.
+
+**Alternatives:** React Router with one route per section.
+
+**Why:**
+- BHV's "pages" are anchor sections on a SPA too — not real routes.
+- For a single-property villa, one well-crafted landing page converts better than fragmenting the story.
+- SEO benefit of separate pages is marginal when there's one indexable entity.
+- Revisit if we add a blog, multiple properties, or location-specific landing pages.
+
+---
+
+## D-012 · Custom scroll-reveal via IntersectionObserver, no Framer Motion · Active · 2026-06-14
+**Context:** Premium UI/UX pass needed scroll-triggered reveals, stagger, micro-interactions.
+
+**Decision:** Hand-rolled `useReveal` hook + `<Reveal>` wrapper. CSS transitions for animations.
+
+**Alternatives:** Framer Motion / `motion` library (~50 KB added).
+
+**Why:** Marketing site needs ~5 animation patterns total. CSS transitions handle them all. Adding a 50 KB library to a 247 KB bundle (~20% growth) wasn't worth it. Revisit if we need physics, layout animations, or orchestrated exit transitions.
+
+---
+
 ## D-010 · Reviews section omitted at launch · Active · 2026-06-13
 **Context:** BHV has video + text reviews. We have an Airbnb listing with reviews but no permission/pipeline to embed.
 

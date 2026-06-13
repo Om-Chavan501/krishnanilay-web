@@ -44,10 +44,11 @@ Originals in use; `.prompt.txt` files alongside images in `assets/` describe the
 ## Open — code / features
 
 - **Reviews section** · deferred · waiting for 3–5 curated Airbnb pull-quotes ([D-010](DECISIONS.md))
-- **Custom-styled Google Map** · deferred · key generated, keyless iframe in use ([D-008](DECISIONS.md))
-- **Image lazy-loading audit** · check that gallery images use `loading="lazy"` everywhere (currently done in Gallery.jsx; verify in Amenities.jsx)
-- **Scroll-reveal animations** · borrow BHV's pattern — fade-in-on-scroll for sections below the fold
+- **Custom-styled Google Map** · deferred · key generated, keyless iframe in use ([D-008](DECISIONS.md)). When upgrading: use `@vis.gl/react-google-maps`, custom marker in ocean palette, custom info-window on click
 - **Skip to content link** · accessibility, not yet added
+- **Light/dark mode (day–night)** · exploration — consider a mode toggle that crossfades hero/gallery images between daytime and night shots (we have both for some scenes), shifting the palette from the ocean-light scheme to a deep-dark ocean variant. Could be implemented as a CSS class toggle on `<html>` + Tailwind `dark:` variants. The image crossfade is the premium differentiator (not just color inversion). Needs night-time villa shots first.
+- **Image dimensions for CLS** · add explicit `width`/`height` attributes to hero + gallery images
+- **Lazy-load hero non-active slides** · only the first slide needs eager loading; defer the rest
 
 ---
 
