@@ -1,0 +1,12 @@
+{
+  "url": "https://www.airbnb.co.in/rooms/1323919523022165771",
+  "eyebrow": "Listed on Airbnb",
+  "headline": "Book with confidence",
+  "subheadline": "Verified listing, real reviews, secure payment — book the way you're used to, with the trust of the platform behind you.",
+  "trust_points": [
+    { "icon": "FaShieldAlt",   "label": "AirCover protection",    "value": "Built-in guarantee" },
+    { "icon": "FaCreditCard",  "label": "Secure payment",         "value": "Via Airbnb" },
+    { "icon": "FaCommentDots", "label": "Direct host messaging",  "value": "Before & during stay" },
+    { "icon": "FaCheckCircle", "label": "Verified property",      "value": "Listing audited" }
+  ]
+}
