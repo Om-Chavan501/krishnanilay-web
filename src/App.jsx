@@ -1,6 +1,7 @@
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import VillaIntro from './components/VillaIntro'
+import Airbnb from './components/Airbnb'
 import Amenities from './components/Amenities'
 import Gallery from './components/Gallery'
 import Location from './components/Location'
@@ -14,6 +15,7 @@ export default function App() {
       <main>
         <Hero />
         <VillaIntro />
+        <Airbnb />
         <Amenities />
         <Gallery />
         <Location />

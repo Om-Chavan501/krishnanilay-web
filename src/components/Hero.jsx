@@ -88,22 +88,22 @@ export default function Hero() {
 
           <div className="mt-10 flex flex-wrap items-center gap-4">
             <a
-              href="#contact"
+              href="https://www.airbnb.co.in/rooms/1323919523022165771"
+              target="_blank"
+              rel="noopener"
               className="group relative overflow-hidden rounded-full bg-white px-7 py-3 text-sm font-medium text-ocean shadow-lg transition-all hover:shadow-2xl hover:shadow-white/20"
             >
               <span className="relative z-10 flex items-center gap-2">
-                Enquire Directly
-                <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+                View on Airbnb
+                <span className="transition-transform duration-300 group-hover:translate-x-1">↗</span>
               </span>
               <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-sand via-rose to-sand transition-transform duration-700 group-hover:translate-x-0" />
             </a>
             <a
-              href="https://www.airbnb.co.in/rooms/1323919523022165771"
-              target="_blank"
-              rel="noopener"
+              href="#contact"
               className="rounded-full border border-white/40 bg-white/5 px-7 py-3 text-sm font-medium text-white backdrop-blur transition-all hover:border-white/70 hover:bg-white/15"
             >
-              View on Airbnb ↗
+              Enquire Directly →
             </a>
           </div>
         </div>
