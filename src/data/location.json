@@ -29,7 +29,11 @@
       "items": [
         { "name": "Swayambhu Ganpati Temple", "distance": "3 km",  "icon": "FaOm",         "description": "400-year-old self-manifested Ganpati shrine" },
         { "name": "Kavi Keshavsut Smarak",    "distance": "1 km",  "icon": "FaBookOpen",   "description": "Memorial to the Marathi poet, born in Malgund" },
-        { "name": "Prachin Konkan Museum",    "distance": "4 km",  "icon": "FaLandmark",   "description": "Open-air museum of old Konkan life" }
+        { "name": "Prachin Konkan Museum",    "distance": "4 km",  "icon": "FaLandmark",   "description": "Open-air museum of old Konkan life" },
+        { "name": "Jindal Ganesh Mandir",     "distance": "~25 km","icon": "FaOm",         "description": "Inside the Jindal township — a serene, well-kept Ganesh shrine" },
+        { "name": "Karhateshwar Shiv Mandir", "distance": "~25 km","icon": "FaOm",         "description": "Ancient seaside Shiva temple behind the Jindal factory" },
+        { "name": "Hedavi Ganpati",           "distance": "~70 km","icon": "FaOm",         "description": "Reached by jetty across the creek — a small temple town" },
+        { "name": "Bamanghal Seaside Mahadev","distance": "~70 km","icon": "FaOm",         "description": "Shore-side Mahadev shrine near Bamanghal, a hidden coastal stop" }
       ]
     },
     {
@@ -40,11 +44,13 @@
       ]
     },
     {
-      "category": "Day Trips",
+      "category": "Day Trips & Adventure",
       "items": [
-        { "name": "Velneshwar Beach",       "distance": "55 km", "icon": "FaWater",      "description": "Calm, secluded beach with palm groves" },
-        { "name": "Marleshwar Falls & Temple", "distance": "60 km", "icon": "FaWater",   "description": "Waterfall + cave temple inside a gorge" },
-        { "name": "Pawas (Swami Swarupanand Ashram)", "distance": "45 km", "icon": "FaOm", "description": "Peaceful spiritual retreat" }
+        { "name": "Nivendi Waterfall",          "distance": "~30 km","icon": "FaWater",      "description": "A cool monsoon-fed waterfall tucked into the hills" },
+        { "name": "Magic World, Ganpatipule",   "distance": "3 km",  "icon": "FaChild",      "description": "Family theme park near the Ganpati temple" },
+        { "name": "Velneshwar Beach",           "distance": "55 km", "icon": "FaWater",      "description": "Calm, secluded beach with palm groves" },
+        { "name": "Marleshwar Falls & Temple",  "distance": "60 km", "icon": "FaWater",      "description": "Waterfall + cave temple inside a gorge" },
+        { "name": "Pawas (Swami Swarupanand Ashram)", "distance": "45 km", "icon": "FaOm",  "description": "Peaceful spiritual retreat" }
       ]
     }
   ],

@@ -2,47 +2,65 @@
   "amenities": [
     {
       "id": 1,
-      "title": "Valley-View Terrace",
-      "description": "A wood-deck terrace running along the hillside — sunrise chai, sundowner spot, stargazing seat.",
+      "title": "First-Floor Terrace",
+      "description": "An aesthetic open terrace on the first floor — barbeque, lounge, conversations, even sleep under the stars.",
       "icon": "FaUmbrellaBeach",
       "image": "/images/amenities/amenities_terrace_valley_view.jpeg",
-      "highlights": ["Wide wood deck", "Panoramic view", "Sunrise + sunset", "Outdoor seating"],
+      "highlights": ["BBQ ready", "Open sky", "Sit & sleep", "Sea breeze"],
       "included": true
     },
     {
       "id": 2,
-      "title": "Full Modular Kitchen",
-      "description": "Gas stove, fridge, utensils, and prep space — cook a full Konkan thali or just morning chai.",
-      "icon": "FaUtensils",
-      "image": "/images/gallery/gallery_indoor_kitchen_window.jpeg",
-      "highlights": ["Gas + utensils", "Fridge", "Crockery", "Local cook on request"],
+      "title": "Four En-Suite Bedrooms",
+      "description": "Two upstairs, two downstairs — each with its own AC, wardrobe with hangers, dressing table, and an attached Western bathroom.",
+      "icon": "FaBed",
+      "image": "/images/gallery/gallery_indoor_bedroom_blue_accent.jpeg",
+      "highlights": ["AC in every room", "Wardrobe & hangers", "Dressing table", "En-suite bath"],
       "included": true
     },
     {
       "id": 3,
-      "title": "Spacious Living Room",
-      "description": "An open hall that doubles as a games room, movie corner, or family gathering space.",
-      "icon": "FaCouch",
-      "image": "/images/gallery/gallery_indoor_living_open_plan.jpeg",
-      "highlights": ["Open layout", "Seating for groups", "Natural light", "TV"],
+      "title": "Bath Essentials Stocked",
+      "description": "Four Western bathrooms with mirrors, towels, napkins, and soap & liquid handwash provided. Arrive with just your bag.",
+      "icon": "FaCheckCircle",
+      "image": "/images/gallery/gallery_indoor_bathroom.jpeg",
+      "highlights": ["4 bathrooms", "Towels & napkins", "Soaps stocked", "Western fittings"],
       "included": true
     },
     {
       "id": 4,
-      "title": "AC Bedrooms",
-      "description": "Air-conditioned rooms with attached bathrooms, designed for restful sleep after long beach days.",
-      "icon": "FaBed",
-      "image": "/images/gallery/gallery_indoor_bedroom_blue_accent.jpeg",
-      "highlights": ["AC", "Attached bath", "Storage", "Quiet"],
+      "title": "Ground-Floor Essentials",
+      "description": "Washing machine, refrigerator, and water purifier on the ground floor — set up for longer, slower stays.",
+      "icon": "FaHome",
+      "image": "/images/amenities/amenities_terrace_valley_view.jpeg",
+      "highlights": ["Washing machine", "Refrigerator", "Water purifier", "Both halves stocked"],
       "included": true
     },
     {
       "id": 5,
+      "title": "Inverter Power Backup",
+      "description": "Inverter-based backup covers the whole villa, both halves — essentials keep running through any outage (AC not included).",
+      "icon": "FaShieldAlt",
+      "image": "/images/amenities/amenities_terrace_valley_view.jpeg",
+      "highlights": ["Whole villa", "Both halves", "Essentials covered", "AC excluded"],
+      "included": true
+    },
+    {
+      "id": 6,
       "title": "Private Parking",
-      "description": "Covered parking inside the property — no street parking, no fuss.",
+      "description": "Covered parking inside the property — drive in, settle in.",
       "icon": "FaCar",
       "image": "/images/gallery/gallery_outdoor_carport_entry.jpeg",
-      "highlights": ["Covered", "Multiple vehicles", "Inside gate", "24/7 access"],
+      "highlights": ["Covered", "Inside gate", "Multiple vehicles", "24/7 access"],
+      "included": true
+    },
+    {
+      "id": 7,
+      "title": "House Rules",
+      "description": "A quiet, family-friendly home — no heavy partying, no alcohol, no smoking. Emergency cooking only; the villa does not have a full kitchen.",
+      "icon": "FaTimesCircle",
+      "image": "/images/gallery/gallery_outdoor_veranda_night.jpeg",
+      "highlights": ["No heavy partying", "No alcohol", "No smoking", "Emergency cooking only"],
       "included": true
     }
   ]

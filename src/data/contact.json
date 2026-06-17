@@ -1,13 +1,13 @@
 {
-  "phone":    "TBD",
-  "whatsapp": "TBD",
-  "email":    "TBD",
+  "phone":    "+91 84462 62945",
+  "whatsapp": "+91 84462 62945",
+  "email":    "om.chavan501@gmail.com",
   "address":  "Sea Vista, Malgund, Ganpatipule, Ratnagiri 415615, Maharashtra",
   "hours":    "Enquiries 8am – 10pm IST",
   "host": {
-    "name":  "TBD",
-    "phone": "TBD",
-    "email": "TBD"
+    "name":  "Deepali Nikumbh",
+    "phone": "+91 84462 62945",
+    "email": "om.chavan501@gmail.com"
   },
   "airbnb_url": "https://www.airbnb.co.in/rooms/1323919523022165771",
   "social_media": {
@@ -21,7 +21,7 @@
   "faqs": [
     { "icon": "FaCalendarAlt", "question": "What are the check-in and check-out times?", "answer": "Standard check-in is 2:00 PM and check-out is 11:00 AM. Flexible timing can be arranged subject to availability." },
     { "icon": "FaUsers",       "question": "Is the entire villa rented out?",            "answer": "Yes. KrishnaNilay is offered as a whole-villa stay — you have the entire property to yourselves." },
-    { "icon": "FaUtensils",    "question": "Is food provided?",                          "answer": "The kitchen is fully equipped for self-cooking. A local cook can be arranged on request for an additional charge — typically Konkan home-style meals." },
+    { "icon": "FaUtensils",    "question": "Is food provided?",                          "answer": "The villa does not have a full kitchen — only emergency cooking facilities. We can help arrange home-style Konkan meals from local cooks on request." },
     { "icon": "FaCar",         "question": "Is parking available?",                      "answer": "Yes. Private covered parking is included with the stay." },
     { "icon": "FaChild",       "question": "Is the villa family- and child-friendly?",   "answer": "Absolutely. The villa is well-suited for families, multi-generational stays, and small group getaways." },
     { "icon": "FaTimesCircle", "question": "What is the cancellation policy?",           "answer": "Cancellation terms depend on the booking platform / direct booking. Please reach out and we'll share the current policy." }
